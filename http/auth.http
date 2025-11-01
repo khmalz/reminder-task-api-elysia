@@ -1,0 +1,25 @@
+###
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "email": "coba-elysia@gmail.com",
+    "password": "password123",
+    "name": "Elysia Tester"
+}
+
+###
+
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "coba-elysia@gmail.com",
+    "password": "password123"
+}
+
+###
+
+POST http://localhost:3000/auth/logout
+Content-Type: application/json
+Authorization: Bearer {paste token}
