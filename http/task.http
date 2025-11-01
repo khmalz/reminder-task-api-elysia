@@ -16,7 +16,7 @@ Content-Type: application/json
 Authorization: Bearer {{authToken}}
 
 ###
-@taskId = cmhg3nnsc0001t238yjqz70fn
+@taskId = cmhg6xzs70001t2fwhu1135jn
 
 GET {{hostname}}/tasks/{{taskId}}
 Authorization: Bearer {{authToken}}
