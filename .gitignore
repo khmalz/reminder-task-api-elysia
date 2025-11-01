@@ -1,0 +1,82 @@
+# Logs
+logs
+*.log
+*debug*.log*
+yarn-error.log*
+
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+coverage
+
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+.stylelintcache
+
+# Output of 'npm pack'
+*.tgz
+
+.yarn-integrity
+
+.env
+.env.*
+!.env.example
+
+.parcel-cache
+
+out
+dist
+.output
+
+# vuepress build output
+.vuepress/dist
+
+# vuepress v2.x temp and cache directory
+.temp
+.cache
+
+# Sveltekit cache directory
+.svelte-kit/
+
+# vitepress build output
+**/.vitepress/dist
+
+# vitepress cache directory
+**/.vitepress/cache
+
+# Serverless directories
+.serverless/
+
+# Firebase cache directory
+.firebase/
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# yarn v3
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+/prisma/generated/prisma
+generated/
