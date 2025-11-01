@@ -80,3 +80,5 @@ dist
 !.yarn/versions
 /prisma/generated/prisma
 generated/
+
+*.db
