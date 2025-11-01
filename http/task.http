@@ -1,0 +1,38 @@
+@authToken = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbWhnMThtc2QwMDAwdDJvODV2ZGFnOHYyIiwiZW1haWwiOiJjb2JhLWVseXNpYUBnbWFpbC5jb20iLCJleHAiOjE3NjI1OTM2MDcsImlhdCI6MTc2MTk4ODgwN30.a_MrPHjgh9U5qwX4eH8CALAUdTN5-v_y8Nh4WDruKB4
+@hostname = http://localhost:3000
+
+POST {{hostname}}/tasks
+Authorization: Bearer {{authToken}}
+Content-Type: application/json
+
+{
+    "title": "Selesaikan coding task routes"
+}
+
+###
+
+GET {{hostname}}/tasks
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+
+###
+@taskId = cmhg3nnsc0001t238yjqz70fn
+
+GET {{hostname}}/tasks/{{taskId}}
+Authorization: Bearer {{authToken}}
+
+###
+
+PATCH {{hostname}}/tasks/{{taskId}}
+Authorization: Bearer {{authToken}}
+Content-Type: application/json
+
+{
+    "title": "Task routes sudah selesai (DI-UPDATE)"
+}
+
+###
+
+DELETE {{hostname}}/tasks/{{taskId}}
+Authorization: Bearer {{authToken}}
+
